@@ -1,0 +1,18 @@
+{
+  "name": "flit",
+  "version": "1.0.0",
+  "title": "مكتبة flit للغة APL",
+  "description": "نشر حزم بايثون البسيطة. كلمات عربية للغة APL تلف حزمة flit.",
+  "entry": "flit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flit"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flit"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flit"
+}
